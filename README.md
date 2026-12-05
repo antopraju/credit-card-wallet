@@ -1,0 +1,1 @@
+Upload these public files to a GitHub Pages repository root. Never upload my-card-data.json or any exported backup. Enable Pages from main / root. Open HTTPS URL in Safari, Add to Home Screen, launch installed app, import private JSON. Export backups regularly. Test offline after initial load. No automatic device sync. Starter issuer terms are unverified.
